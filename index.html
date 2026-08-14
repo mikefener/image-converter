@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HEIC → JPG — Image Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>HEIC → JPG Converter</h1>
+    <p class="tagline">Convert HEIC to JPG in your browser — files never leave your device.</p>
+  </header>
+  <main data-default-target="jpg">
+    <div class="intro">
+      <label for="target-select">Convert to:</label>
+      <select id="target-select">
+        <option value="jpg">JPG (default)</option>
+        <option value="png">PNG</option>
+        <option value="webp">WEBP</option>
+      </select>
+    </div>
+
+    <div id="drop-zone" class="drop-zone">
+      <p>Drop images here or <label for="file-input" class="button">choose files</label></p>
+      <input id="file-input" type="file" accept=".heic,image/*" multiple />
+    </div>
+
+    <div id="controls">
+      <button id="convert-btn" disabled>Convert</button>
+      <a id="download-link" style="display:none">Download</a>
+    </div>
+
+    <div id="info" aria-live="polite"></div>
+
+    <div id="progress" class="progress" aria-hidden="true">
+      <div id="progress-bar" class="progress-bar" style="width:0%"></div>
+    </div>
+
+    <div id="preview-container"></div>
+
+    <section class="privacy">
+      <strong>Privacy:</strong> Your files are processed in your browser and never uploaded.
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/heic2any/dist/heic2any.min.js"></script>
+  <!-- Analytics placeholder: enable your analytics provider here (privacy-first) -->
+  <!-- Example (Plausible): <script defer data-domain="example.com" src="https://plausible.io/js/plausible.js"></script> -->
+
+  <!-- Ad placeholder: insert ad network script / container when ready -->
+  <div id="ad-slot" aria-hidden="true" style="max-width:728px;margin:16px auto;text-align:center;"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

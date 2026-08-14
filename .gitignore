@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.env
+npm-debug.log
+/.cache
+/.parcel-cache
+/dist
+/.idea
+.vscode

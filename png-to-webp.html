@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PNG to WEBP — Fast & Private</title>
+  <meta name="description" content="Convert PNG to WEBP in your browser. Files never leave your device.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-default-target="webp">
+  <header>
+    <h1>PNG to WEBP — Fast & Private</h1>
+    <p class="tagline">Convert PNG to WEBP in your browser. Files never leave your device.</p>
+  </header>
+
+  <main data-default-target="webp">
+    <div class="intro">
+      <label for="target-select">Convert to:</label>
+      <select id="target-select">
+        <option value="jpg">JPG</option>
+        <option value="png">PNG</option>
+        <option value="webp">WEBP</option>
+      </select>
+    </div>
+
+    <div id="drop-zone" class="drop-zone">
+      <p>Drop files here or <label for="file-input" class="button">choose files</label></p>
+      <input id="file-input" type="file" accept="image/png,image/*" multiple />
+    </div>
+
+    <div id="controls">
+      <button id="convert-btn" disabled>Convert</button>
+    </div>
+
+    <div id="info" aria-live="polite"></div>
+    <div id="progress" class="progress" aria-hidden="true">
+      <div id="progress-bar" class="progress-bar" style="width:0%"></div>
+    </div>
+    <div id="preview-container"></div>
+
+    <section class="privacy">
+      <strong>Privacy:</strong> Your files are processed in your browser and never uploaded.
+    </section>
+  </main>
+
+  
+
+  <!-- Ad placeholder: keep privacy-first; serve ads client-side only when configured -->
+  <div id="ad-slot" aria-hidden="true" style="max-width:728px;margin:16px auto;text-align:center;">
+    <!-- Insert ad network script here when ready -->
+  </div>
+
+  <script src="https://unpkg.com/heic2any/dist/heic2any.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

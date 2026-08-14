@@ -1,0 +1,25 @@
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;margin:0;padding:0}
+body{display:flex;flex-direction:column;min-height:100vh;background:#f6f7fb;color:#0b1220}
+header{padding:24px;text-align:center}
+h1{font-size:1.25rem;margin-bottom:6px}
+.tagline{color:#334155;font-size:0.95rem}
+main{max-width:760px;margin:18px auto;padding:18px}
+.drop-zone{border:2px dashed #cbd5e1;border-radius:8px;padding:28px;text-align:center;background:#fff}
+.button{color:#0b1220;background:#eef2ff;padding:6px 10px;border-radius:6px;cursor:pointer}
+#file-input{display:none}
+#controls{margin-top:12px;display:flex;gap:10px;align-items:center}
+#convert-btn{padding:8px 12px;border-radius:6px;border:0;background:#2563eb;color:#fff;cursor:pointer}
+#convert-btn:disabled{opacity:0.5;cursor:not-allowed}
+#download-link{padding:8px 12px;border-radius:6px;background:#10b981;color:#fff;text-decoration:none}
+#preview-container{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+#preview-container img{max-width:140px;height:auto;border-radius:6px;box-shadow:0 4px 12px rgba(2,6,23,0.08)}
+
+.file-item{display:flex;gap:12px;align-items:center;padding:8px;background:#fff;border-radius:6px}
+.file-name{font-size:0.95rem;color:#0b1220}
+.file-actions{margin-left:auto;display:flex;gap:8px}
+
+.progress{height:10px;background:#e6eef8;border-radius:999px;overflow:hidden;margin-top:12px}
+.progress-bar{height:100%;background:#2563eb;transition:width 200ms linear}
+#info{margin-top:12px;color:#334155;font-size:0.95rem}
+.privacy{margin-top:18px;padding:12px;background:#f1f5f9;border-radius:6px;color:#0b1220}
+@media (max-width:520px){main{padding:12px}}
